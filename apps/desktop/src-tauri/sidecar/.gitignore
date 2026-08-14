@@ -1,0 +1,3 @@
+# Downloaded Node runtime and installed DSH deps are build artifacts.
+node/
+dsh-app/node_modules/

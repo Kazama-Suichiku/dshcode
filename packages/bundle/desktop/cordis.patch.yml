@@ -1,0 +1,6 @@
+# Desktop bridge: mounts the desktop native-capability client row over the
+# web-app surface. Applied after dsh-web-app; loads the browser half into the
+# client module table so the WebView can call the Tauri shell's commands.
+- insert:
+    - id: ui-desktop
+      name: '@deepseek-ai/dsh-client-ui-desktop'

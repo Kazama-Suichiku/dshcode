@@ -1,0 +1,8 @@
+# Cached Node.js download archives (re-downloaded on demand).
+.cache/
+
+# The repo root .gitignore ignores every `lib/` (build-output convention), but
+# this package's `lib/` holds SOURCE (shared path constants + archive extractors),
+# so re-include it.
+!lib/
+!lib/**
